@@ -1,0 +1,139 @@
+{
+  "common": {
+    "loading": "جارٍ التحميل…",
+    "error": "حدث خطأ ما",
+    "save": "حفظ",
+    "cancel": "إلغاء",
+    "delete": "حذف",
+    "edit": "تعديل",
+    "create": "إنشاء",
+    "search": "بحث",
+    "back": "رجوع",
+    "next": "التالي",
+    "previous": "السابق",
+    "submit": "إرسال",
+    "confirm": "تأكيد",
+    "yes": "نعم",
+    "no": "لا",
+    "all": "الكل",
+    "active": "نشط",
+    "inactive": "غير نشط"
+  },
+  "auth": {
+    "signIn": "تسجيل الدخول",
+    "signOut": "تسجيل الخروج",
+    "email": "البريد الإلكتروني",
+    "password": "كلمة المرور"
+  },
+  "nav": {
+    "home": "الرئيسية",
+    "dashboard": "لوحة التحكم",
+    "users": "المستخدمون",
+    "docs": "الوثائق"
+  },
+  "home": {
+    "brand": "قالب رياكت",
+    "hero": {
+      "eyebrow": "قالب رياكت جاهز للإنتاج",
+      "title": "كل ما تحتاجه لإطلاق تطبيق احترافي",
+      "subtitle": "توجيه المسارات وطبقة API وReact Query ونماذج FormProvider وجداول مدفوعة من الخادم ومخططات وi18n مع دعم RTL ورموز سمات و55 مكوّن من shadcn/ui — جاهزة وموصولة.",
+      "cta": "فتح لوحة التحكم",
+      "secondary": "قراءة الوثائق"
+    },
+    "stats": {
+      "title": "نظرة عامة",
+      "subtitle": "بيانات تجريبية مباشرة لعرض البطاقات والشارات وشريط التقدم.",
+      "users": "المستخدمون النشطون",
+      "revenue": "الإيرادات (هذا الشهر)",
+      "orders": "الطلبات اليوم",
+      "uptime": "تشغيل API",
+      "trend": "مقارنة بالأسبوع الماضي"
+    },
+    "form": {
+      "title": "النماذج",
+      "subtitle": "FormContainer مع وحدات تحكم register وController، تحقق عبر Zod.",
+      "fullName": "الاسم الكامل",
+      "email": "البريد الإلكتروني",
+      "role": "الدور",
+      "rolePlaceholder": "اختر دورًا",
+      "interests": "الاهتمامات",
+      "experience": "سنوات الخبرة",
+      "joinDate": "تاريخ الانضمام",
+      "newsletter": "اشترك في النشرة البريدية",
+      "notifyMe": "أرسل لي إشعارات بالنشاط",
+      "notes": "ملاحظات",
+      "notesPlaceholder": "أي شيء آخر تود إخبارنا به؟",
+      "submit": "إرسال",
+      "success": "تم إرسال النموذج",
+      "successDescription": "افتح الكونسول لرؤية البيانات المرسلة.",
+      "roles": {
+        "admin": "مسؤول",
+        "editor": "محرر",
+        "viewer": "مشاهد"
+      },
+      "interestsOptions": {
+        "design": "التصميم",
+        "engineering": "الهندسة",
+        "product": "المنتج",
+        "research": "البحث"
+      }
+    },
+    "table": {
+      "title": "جداول البيانات",
+      "subtitle": "DataTable مع شريط أدوات وفلاتر متعددة وأعمدة قابلة للفرز وترقيم صفحات.",
+      "search": "ابحث عن أعضاء الفريق…",
+      "columns": {
+        "name": "الاسم",
+        "email": "البريد",
+        "role": "الدور",
+        "status": "الحالة",
+        "joined": "تاريخ الانضمام",
+        "score": "النقاط"
+      },
+      "status": {
+        "active": "نشط",
+        "pending": "قيد الانتظار",
+        "banned": "محظور"
+      }
+    },
+    "chart": {
+      "title": "المخططات",
+      "subtitle": "Recharts عبر حاوية shadcn — مدعومة بالسمات وقابلة للتجاوب.",
+      "revenue": "الإيرادات",
+      "orders": "الطلبات",
+      "monthly": "الأداء الشهري",
+      "channels": "المبيعات حسب القناة"
+    },
+    "components": {
+      "title": "مكونات إضافية",
+      "subtitle": "علامات تبويب وأكورديون وتنبيهات وأفاتار وتلميحات وحوارات ولوحات منزلقة ومفاتيح — كلها متصلة بالسمة.",
+      "tabs": {
+        "feedback": "ملاحظات",
+        "overlays": "نوافذ",
+        "interactions": "تفاعلات"
+      },
+      "alertTitle": "تنبيه",
+      "alertDescription": "تتكيف التنبيهات تلقائيًا مع السمة الفاتحة والداكنة.",
+      "openDialog": "فتح الحوار",
+      "openSheet": "فتح اللوحة",
+      "dialogTitle": "هل أنت متأكد؟",
+      "dialogDescription": "يمكن التراجع عن هذا الإجراء من سجل التدقيق.",
+      "sheetTitle": "الإعدادات",
+      "sheetDescription": "تظهر اللوحة من حافة inline-end في كلا الاتجاهين LTR وRTL.",
+      "tooltipTrigger": "حرّك المؤشر هنا",
+      "tooltipContent": "التلميحات تعمل بكلتا اللغتين.",
+      "accordion": {
+        "q1": "هل القالب مجاني للاستخدام؟",
+        "a1": "نعم. مرخص بموجب MIT — انسخه وانطلق.",
+        "q2": "هل يدعم RTL؟",
+        "a2": "نعم. يتغير اتجاه HTML عند اختيار العربية، وخصائص Tailwind المنطقية (ps- وpe- وms- وme-) تتعامل مع الاتجاه.",
+        "q3": "هل يمكنني إضافة مكونات shadcn أخرى؟",
+        "a3": "شغّل npm run shadcn:add -- <component>. السكربت ينظم المكون في مجلد ويعيد كتابة الاستيرادات."
+      }
+    },
+    "footer": {
+      "tagline": "مبني باستخدام React 19 وVite وTypeScript وTailwind v4 وshadcn/ui وTanStack Query وTable.",
+      "docs": "البنية والقواعد"
+    }
+  }
+}

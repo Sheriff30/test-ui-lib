@@ -1,0 +1,48 @@
+{
+  "compilerOptions": {
+    "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.app.tsbuildinfo",
+    "target": "ES2022",
+    "useDefineForClassFields": true,
+    "lib": ["ES2022", "DOM", "DOM.Iterable"],
+    "module": "ESNext",
+    "types": ["vite/client"],
+    "skipLibCheck": true,
+
+    /* Bundler mode */
+    "moduleResolution": "bundler",
+    "allowImportingTsExtensions": true,
+    "verbatimModuleSyntax": true,
+    "moduleDetection": "force",
+    "noEmit": true,
+    "jsx": "react-jsx",
+
+    /* Linting */
+    "strict": true,
+    "noUnusedLocals": true,
+    "noUnusedParameters": true,
+    "erasableSyntaxOnly": true,
+    "noFallthroughCasesInSwitch": true,
+    "noUncheckedSideEffectImports": true,
+    "resolveJsonModule": true,
+    "paths": {
+      "@/*": ["./src/*"],
+      "@api/*": ["./src/api/*"],
+      "@components/*": ["./src/components/*"],
+      "@hooks/*": ["./src/lib/hooks/*"],
+      "@contexts": ["./src/lib/contexts/index"],
+      "@constants": ["./src/lib/constants/index"],
+      "@utils": ["./src/lib/utils/index"],
+      "@hoc": ["./src/lib/hoc/index"],
+      "@app-types": ["./src/types/index"],
+      "@routes": ["./src/routes/index"],
+      "@pages/*": ["./src/pages/*"],
+      "@views/*": ["./src/views/*"],
+      "@layouts/*": ["./src/layouts/*"],
+      "@validations/*": ["./src/validations/*"],
+      "@locales/*": ["./src/locales/*"],
+      "@assets/*": ["./src/assets/*"],
+      "@app-config": ["./src/app-config/index"]
+    }
+  },
+  "include": ["src"]
+}

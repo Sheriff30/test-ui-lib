@@ -1,0 +1,59 @@
+import { useId, type ComponentProps } from 'react';
+import { useController, useFormContext, type FieldValues } from 'react-hook-form';
+
+import { Textarea } from '@components/ui';
+import { cn } from '@utils';
+
+import type { FieldBaseProps } from '@app-types';
+
+import { FormControl } from '@components/forms/form-control';
+import { FormLabel } from '@components/forms/form-label';
+import { FormMessage } from '@components/forms/form-message';
+
+type FormTextareaProps<TFieldValues extends FieldValues = FieldValues> = Omit<
+  ComponentProps<typeof Textarea>,
+  'name'
+> &
+  FieldBaseProps<TFieldValues>;
+
+function FormTextarea<TFieldValues extends FieldValues = FieldValues>({
+  name,
+  label,
+  required,
+  containerClassName,
+  labelClassName,
+  errorClassName,
+  className,
+  ...props
+}: FormTextareaProps<TFieldValues>) {
+  const { register } = useFormContext<TFieldValues>();
+  const {
+    fieldState: { error },
+  } = useController<TFieldValues>({ name });
+  const id = `${name}-${useId()}`;
+
+  return (
+    <FormControl className={containerClassName}>
+      <FormLabel
+        className={labelClassName}
+        hidden={!label}
+        error={error}
+        htmlFor={id}
+        required={required}
+      >
+        {label}
+      </FormLabel>
+      <div className="relative">
+        <Textarea
+          id={id}
+          className={cn(error && 'border-destructive', className)}
+          {...register(name)}
+          {...props}
+        />
+        <FormMessage className={errorClassName} hidden={!error} error={error} />
+      </div>
+    </FormControl>
+  );
+}
+
+export default FormTextarea;

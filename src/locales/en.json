@@ -1,0 +1,139 @@
+{
+  "common": {
+    "loading": "Loading…",
+    "error": "Something went wrong",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "create": "Create",
+    "search": "Search",
+    "back": "Back",
+    "next": "Next",
+    "previous": "Previous",
+    "submit": "Submit",
+    "confirm": "Confirm",
+    "yes": "Yes",
+    "no": "No",
+    "all": "All",
+    "active": "Active",
+    "inactive": "Inactive"
+  },
+  "auth": {
+    "signIn": "Sign in",
+    "signOut": "Sign out",
+    "email": "Email",
+    "password": "Password"
+  },
+  "nav": {
+    "home": "Home",
+    "dashboard": "Dashboard",
+    "users": "Users",
+    "docs": "Docs"
+  },
+  "home": {
+    "brand": "React Starter",
+    "hero": {
+      "eyebrow": "Production-grade React template",
+      "title": "Everything you need to ship a serious app",
+      "subtitle": "Routing, API layer, React Query, FormProvider forms, server-driven tables, charts, i18n with RTL, theme tokens, and 55 shadcn/ui components — pre-wired and ready.",
+      "cta": "Open dashboard",
+      "secondary": "Read docs"
+    },
+    "stats": {
+      "title": "At a glance",
+      "subtitle": "Live demo data showing Card, Badge, and Progress.",
+      "users": "Active users",
+      "revenue": "Revenue (MTD)",
+      "orders": "Orders today",
+      "uptime": "API uptime",
+      "trend": "vs last week"
+    },
+    "form": {
+      "title": "Forms",
+      "subtitle": "FormContainer + register-based and Controller-based wrappers, validated with Zod.",
+      "fullName": "Full name",
+      "email": "Email",
+      "role": "Role",
+      "rolePlaceholder": "Pick a role",
+      "interests": "Interests",
+      "experience": "Years of experience",
+      "joinDate": "Join date",
+      "newsletter": "Subscribe to newsletter",
+      "notifyMe": "Email me on activity",
+      "notes": "Notes",
+      "notesPlaceholder": "Anything else we should know?",
+      "submit": "Submit",
+      "success": "Form submitted",
+      "successDescription": "Check the console for the payload.",
+      "roles": {
+        "admin": "Admin",
+        "editor": "Editor",
+        "viewer": "Viewer"
+      },
+      "interestsOptions": {
+        "design": "Design",
+        "engineering": "Engineering",
+        "product": "Product",
+        "research": "Research"
+      }
+    },
+    "table": {
+      "title": "Data tables",
+      "subtitle": "DataTable with toolbar, faceted filters, sortable columns, pagination.",
+      "search": "Search teammates…",
+      "columns": {
+        "name": "Name",
+        "email": "Email",
+        "role": "Role",
+        "status": "Status",
+        "joined": "Joined",
+        "score": "Score"
+      },
+      "status": {
+        "active": "Active",
+        "pending": "Pending",
+        "banned": "Banned"
+      }
+    },
+    "chart": {
+      "title": "Charts",
+      "subtitle": "Recharts via the shadcn chart container — themed and responsive.",
+      "revenue": "Revenue",
+      "orders": "Orders",
+      "monthly": "Monthly performance",
+      "channels": "Sales by channel"
+    },
+    "components": {
+      "title": "More components",
+      "subtitle": "Tabs, Accordion, Alert, Avatar, Tooltip, Dialog, Sheet, Switch — all wired into the theme.",
+      "tabs": {
+        "feedback": "Feedback",
+        "overlays": "Overlays",
+        "interactions": "Interactions"
+      },
+      "alertTitle": "Heads up",
+      "alertDescription": "Alerts adapt to light and dark themes automatically.",
+      "openDialog": "Open dialog",
+      "openSheet": "Open sheet",
+      "dialogTitle": "Are you sure?",
+      "dialogDescription": "This action can be undone from the audit log.",
+      "sheetTitle": "Settings",
+      "sheetDescription": "Sheet renders from the inline-end edge in both LTR and RTL.",
+      "tooltipTrigger": "Hover me",
+      "tooltipContent": "Tooltips work in both languages.",
+      "accordion": {
+        "q1": "Is this template free to use?",
+        "a1": "Yes. MIT licensed — fork it and ship.",
+        "q2": "Does it support RTL?",
+        "a2": "Yes. The HTML dir attribute flips when language is Arabic, and Tailwind logical properties (ps-, pe-, ms-, me-) handle direction.",
+        "q3": "Can I add more shadcn components?",
+        "a3": "Run npm run shadcn:add -- <component>. The script auto-organizes into folders and rewrites imports."
+      }
+    },
+    "footer": {
+      "tagline": "Built with React 19, Vite, TypeScript, Tailwind v4, shadcn/ui, TanStack Query and Table.",
+      "docs": "Architecture & rules"
+    }
+  }
+}
